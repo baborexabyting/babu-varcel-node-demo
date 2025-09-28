@@ -1,0 +1,16 @@
+{
+  "name": "varcel-node-demo",
+  "version": "0.0.1",
+  "description": "",
+  "main": "server.js",
+  // "scripts": {
+  //   "start": "node api/slash"
+  // },
+  "author": "Shofiullah Babor",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "serverless-http": "^4.0.0"
+  }
+}
